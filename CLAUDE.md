@@ -61,10 +61,10 @@ Priority tags: **[Core]** = don't skip · **[Useful]** = do if time allows · **
 - [ ] Pretraining vs. fine-tuning vs. inference
 
 ### Module 3 — LLM engineering fundamentals **[Core]**
-- [ ] LLM APIs (OpenAI, Anthropic, open models via Groq/Together/Ollama)
+- [x] LLM APIs (OpenAI, Anthropic, open models via Groq/Together/Ollama) — done via Gemini free tier, `lessons/lesson_00_llm_basics.py`
 - [ ] Prompting: zero/few-shot, chain-of-thought, system prompts
-- [ ] Structured outputs (JSON mode, Pydantic schemas)
-- [ ] Function/tool calling
+- [x] Structured outputs (JSON mode, Pydantic schemas)
+- [x] Function/tool calling
 - [ ] Context window management, token/cost economics
 - [ ] Model comparison: latency, cost, quality tradeoffs
 
