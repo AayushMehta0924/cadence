@@ -69,9 +69,9 @@ Priority tags: **[Core]** = don't skip · **[Useful]** = do if time allows · **
 - [ ] Model comparison: latency, cost, quality tradeoffs
 
 ### Module 4 — RAG (Retrieval-Augmented Generation) **[Core]**
-- [ ] Document loading & chunking strategy
-- [ ] Embedding model selection
-- [ ] Vector databases: Chroma (local), Pinecone/Qdrant/Weaviate/pgvector (production)
+- [x] Document loading & chunking strategy — fixed-size baseline, `src/cadence/rag/ingest.py`
+- [x] Embedding model selection — local `sentence-transformers` (`all-MiniLM-L6-v2`)
+- [x] Vector databases: Chroma (local), Pinecone/Qdrant/Weaviate/pgvector (production)
 - [ ] Hybrid search (vector + keyword), reranking
 - [ ] Query transformation: multi-query, RAG fusion, decomposition, step-back, HyDE
 - [ ] RAG evaluation: RAGAS, faithfulness, relevance, groundedness
@@ -154,9 +154,9 @@ One system that touches nearly every module above — discovery + practice + the
 - **Observability:** LangSmith or equivalent
 
 ### Phase 1 — Knowledge chatbot *(Modules 3, 4)*
-- [ ] RAG over music theory reference (scales, chords, progressions)
-- [ ] RAG over your own practice journal entries
-- [ ] Basic chat interface
+- [x] RAG over music theory reference (scales, chords, progressions)
+- [ ] RAG over your own practice journal entries — deferred until real journal entries exist
+- [x] Basic chat interface
 
 ### Phase 2 — Real tool-calling *(Module 3)*
 - [ ] Spotify OAuth integration
